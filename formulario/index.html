@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Auditoria de Estoque</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main>
+        <h1>Auditoria de Estoque - Cadastro</h1>
+
+        <form id="auditForm">
+            <label for="produto">Produto:</label>
+            <input type="text" id="produto" name="produto" required />
+
+            <label for="categoria">Categoria:</label>
+            <select id="categoria" name="categoria" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="Farmácia">Farmácia</option>
+                <option value="Almoxarifado">Almoxarifado</option>
+                <option value="UTI">UTI</option>
+                <option value="Leitos">Leitos</option>
+                <option value="Centro Cirúrgico">Centro Cirúrgico</option>
+                <option value="Emergência">Emergência</option>
+            </select>
+
+            <label for="local">Local:</label>
+            <input type="text" id="local" name="local" placeholder="Ex: Bloco A, Sala 101" required />
+
+            <label for="quantidadeEsperada">Quantidade Esperada:</label>
+            <input type="number" id="quantidadeEsperada" name="quantidadeEsperada" min="0" required />
+
+            <label for="quantidadeEncontrada">Quantidade Encontrada:</label>
+            <input type="number" id="quantidadeEncontrada" name="quantidadeEncontrada" min="0" required />
+
+            <label for="dataAuditoria">Data da Auditoria:</label>
+            <input type="date" id="dataAuditoria" name="dataAuditoria" required />
+
+            <label for="responsavel">Responsável:</label>
+            <input type="text" id="responsavel" name="responsavel" required />
+
+            <button type="submit">Adicionar Produto à Auditoria</button>
+        </form>
+
+        <div class="Lista_produtos">
+            <h2>Produtos na Auditoria Atual</h2>
+            <table id="tabelaAuditoria">
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Categoria</th>
+                        <th>Local</th>
+                        <th>Esperada</th>
+                        <th>Encontrada</th>
+                        <th>Responsável</th>
+                        <th>Data</th>
+                        <th>Remover</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Linhas adicionadas via JS -->
+                </tbody>
+            </table>
+        </div>
+        <button id="finalizarAuditoria">Finalizar Auditoria</button>
+        <section id="mensagem"></section>
+        <button onclick="visualizar_dashboard()">Visualizar dashboard</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Auditoria</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Dashboard de Auditorias</h1>
+
+<!-- FILTROS -->
+<label>Filtrar por setor:</label>
+<select id="filtroSetor">
+    <option value="">Todos</option>
+</select>
+
+<button onclick="filtrar()">Filtrar</button>
+<button onclick="logout()">Sair</button>
+
+
+<!-- TABELA -->
+<h2>Auditorias</h2>
+<table border="1">
+<thead>
+<tr>
+<th>ID</th>
+<th>Data</th>
+<th>Setor</th>
+<th>Responsável</th>
+</tr>
+</thead>
+<tbody id="tabelaAuditorias"></tbody>
+</table>
+
+<!-- GRÁFICO -->
+<h2>Auditorias por Setor</h2>
+<canvas id="grafico"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>
